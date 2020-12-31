@@ -4,3 +4,5 @@ https://elchupanibrei.livejournal.com/53764.html
 
 ### Schematic
 ![](https://ic.pics.livejournal.com/elchupanibrei/30212434/132134/132134_original.jpg)
+
+### [Datasheet](https://datasheet.lcsc.com/szlcsc/1901291508_Aosong-Guangzhou-Elec-AHT10_C368909.pdf)
