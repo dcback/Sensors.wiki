@@ -7,7 +7,7 @@ https://elchupanibrei.livejournal.com/53764.html
 ### Schematic
 ![](https://ic.pics.livejournal.com/elchupanibrei/30212434/132134/132134_original.jpg)
 
-### [Datasheet](https://www.eleparts.co.kr/data/_gextends/good-pdf/202004/good-pdf-9375862-2.pdf)
+[Datasheet](https://www.eleparts.co.kr/data/_gextends/good-pdf/202004/good-pdf-9375862-2.pdf)
 
 ### Reference
 * https://github.com/Thinary/AHT10
